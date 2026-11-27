@@ -6,7 +6,7 @@
 
 - `versionCode`: 20
 - `versionName`: 1.5.0
-- APK: `https://aka.doubaocdn.com/s/Q34gfENiz1`
+- APK: `https://aka.doubaocdn.com/s/hlTymYUGEu`
 - 主清单: `https://raw.githubusercontent.com/mod1900/doubao-gateway-updates/main/update.json`
 - 镜像: `https://cdn.jsdelivr.net/gh/mod1900/doubao-gateway-updates@main/update.json`
 
