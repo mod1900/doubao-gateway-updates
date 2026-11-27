@@ -1,0 +1,52 @@
+name: Publish v1.5.0 release
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-v1.5.0.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download and verify APK
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 3 --retry-delay 2 \
+            --output doubao-gateway-1.5.0.apk \
+            "https://aka.doubaocdn.com/s/VDaTNM1VEV"
+          echo "1262410cfabbcc24016b6f6f31981626345648450d2ffddb5054fd079280f327  doubao-gateway-1.5.0.apk" | sha256sum --check
+          test "$(stat -c%s doubao-gateway-1.5.0.apk)" -eq 1327021
+
+      - name: Create or update release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh release view v1.5.0 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload v1.5.0 doubao-gateway-1.5.0.apk \
+              --repo "$GITHUB_REPOSITORY" --clobber
+            gh release edit v1.5.0 \
+              --repo "$GITHUB_REPOSITORY" \
+              --title "v1.5.0 · 应用内更新" \
+              --notes-file release-notes/v1.5.0.md
+          else
+            gh release create v1.5.0 doubao-gateway-1.5.0.apk \
+              --repo "$GITHUB_REPOSITORY" \
+              --target main \
+              --title "v1.5.0 · 应用内更新" \
+              --notes-file release-notes/v1.5.0.md
+          fi
+
+      - name: Show release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release view v1.5.0 --repo "$GITHUB_REPOSITORY"
