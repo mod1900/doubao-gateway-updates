@@ -1,11 +1,11 @@
 {
   "versionCode": 20,
   "versionName": "1.5.0",
-  "apkUrl": "https://aka.doubaocdn.com/s/Q34gfENiz1",
+  "apkUrl": "https://aka.doubaocdn.com/s/hlTymYUGEu",
   "apkUrls": [
-    "https://aka.doubaocdn.com/s/Q34gfENiz1"
+    "https://aka.doubaocdn.com/s/hlTymYUGEu"
   ],
-  "sha256": "0f2663465f6d3347f3d58d57d448ed990155fb11b500189914624dbd14d1070d",
+  "sha256": "5c6584fbd032a65d7a95d43582a75da360a550010fb5e66b586a6c9650c612cd",
   "sizeBytes": 1327021,
   "notes": "v1.5.0 加入应用内更新：在「网关」页可检查、下载、校验并调起系统安装器；发现新版本时会提示。签到、多账号与网关功能保持不变。"
 }
