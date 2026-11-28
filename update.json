@@ -1,12 +1,12 @@
 {
-  "versionCode": 22,
-  "versionName": "1.5.2",
-  "apkUrl": "https://aka.doubaocdn.com/s/RLWXclOfp2",
+  "versionCode": 20,
+  "versionName": "1.5.0",
+  "apkUrl": "https://aka.doubaocdn.com/s/VDaTNM1VEV",
   "apkUrls": [
-    "https://aka.doubaocdn.com/s/RLWXclOfp2",
-    "https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.2/doubao-gateway-1.5.2.apk"
+    "https://aka.doubaocdn.com/s/VDaTNM1VEV",
+    "https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.0/doubao-gateway-1.5.0.apk"
   ],
-  "sha256": "20c8bebc997ca4daf829ac5755e2aa61d7a07a7a2ebb226aff3f208f1b197d0d",
+  "sha256": "1262410cfabbcc24016b6f6f31981626345648450d2ffddb5054fd079280f327",
   "sizeBytes": 1327021,
-  "notes": "v1.5.2 修复「检查更新失败：Connection reset」：清单改为按顺序尝试 jsd.onmicrosoft.cn、gh-proxy、ghfast、gcore/fastly/jsDelivr 和 GitHub raw 共 7 个镜像，并加时间戳绕过 CDN 旧缓存；所有镜像失败时会显示尝试数量。v1.5.1 的签到入口修复一并保留。"
+  "notes": "v1.5.0 加入应用内更新：在「网关」页可检查、下载、校验并调起系统安装器；发现新版本时会提示。签到、多账号与网关功能保持不变。GitHub Release 与 CDN 均可下载。"
 }
