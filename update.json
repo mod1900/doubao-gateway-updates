@@ -1,12 +1,12 @@
 {
-  "versionCode": 21,
-  "versionName": "1.5.1",
-  "apkUrl": "https://aka.doubaocdn.com/s/px8frvw7uR",
+  "versionCode": 22,
+  "versionName": "1.5.2",
+  "apkUrl": "https://aka.doubaocdn.com/s/RLWXclOfp2",
   "apkUrls": [
-    "https://aka.doubaocdn.com/s/px8frvw7uR",
-    "https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.1/doubao-gateway-1.5.1.apk"
+    "https://aka.doubaocdn.com/s/RLWXclOfp2",
+    "https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.2/doubao-gateway-1.5.2.apk"
   ],
-  "sha256": "74d188a7b75f8a50884ec67042553e585c6f4415ac8fc6fb5377c3449d566086",
+  "sha256": "20c8bebc997ca4daf829ac5755e2aa61d7a07a7a2ebb226aff3f208f1b197d0d",
   "sizeBytes": 1327021,
-  "notes": "v1.5.1 修复签到入口漏识别：官方活动页把每日签到卡片放进懒加载/可滚动列表时，标题可能被截断成「每…」，按钮也可能是「去完成 / 立即领」。本版同时识别「每日签到 / 每日可领」行，接受这些按钮，并在未点击前逐轮滚动页面；只有页面明确出现已签文案才判成功。"
+  "notes": "v1.5.2 修复「检查更新失败：Connection reset」：清单改为按顺序尝试 jsd.onmicrosoft.cn、gh-proxy、ghfast、gcore/fastly/jsDelivr 和 GitHub raw 共 7 个镜像，并加时间戳绕过 CDN 旧缓存；所有镜像失败时会显示尝试数量。v1.5.1 的签到入口修复一并保留。"
 }
