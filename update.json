@@ -1,12 +1,12 @@
 {
-  "versionCode": 20,
-  "versionName": "1.5.0",
-  "apkUrl": "https://aka.doubaocdn.com/s/VDaTNM1VEV",
+  "versionCode": 21,
+  "versionName": "1.5.1",
+  "apkUrl": "https://aka.doubaocdn.com/s/px8frvw7uR",
   "apkUrls": [
-    "https://aka.doubaocdn.com/s/VDaTNM1VEV",
-    "https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.0/doubao-gateway-1.5.0.apk"
+    "https://aka.doubaocdn.com/s/px8frvw7uR",
+    "https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.1/doubao-gateway-1.5.1.apk"
   ],
-  "sha256": "1262410cfabbcc24016b6f6f31981626345648450d2ffddb5054fd079280f327",
+  "sha256": "74d188a7b75f8a50884ec67042553e585c6f4415ac8fc6fb5377c3449d566086",
   "sizeBytes": 1327021,
-  "notes": "v1.5.0 加入应用内更新：在「网关」页可检查、下载、校验并调起系统安装器；发现新版本时会提示。签到、多账号与网关功能保持不变。GitHub Release 与 CDN 均可下载。"
+  "notes": "v1.5.1 修复签到入口漏识别：官方活动页把每日签到卡片放进懒加载/可滚动列表时，标题可能被截断成「每…」，按钮也可能是「去完成 / 立即领」。本版同时识别「每日签到 / 每日可领」行，接受这些按钮，并在未点击前逐轮滚动页面；只有页面明确出现已签文案才判成功。"
 }
