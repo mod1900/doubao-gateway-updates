@@ -1,0 +1,30 @@
+name: Roll back latest release to v1.5.0
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/rollback-1.5.0.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  rollback:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mark v1.5.1 and v1.5.2 as pre-release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          gh api -X PATCH --input - repos/${{ github.repository }}/releases/461221339 <<'JSON'
+          {"prerelease": true}
+          JSON
+          gh api -X PATCH --input - repos/${{ github.repository }}/releases/461247203 <<'JSON'
+          {"prerelease": true}
+          JSON
+          gh release view v1.5.0 --json tagName,name,isPrerelease,isLatest
+          gh release view v1.5.1 --json tagName,name,isPrerelease,isLatest
+          gh release view v1.5.2 --json tagName,name,isPrerelease,isLatest
