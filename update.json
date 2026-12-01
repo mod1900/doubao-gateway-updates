@@ -1,12 +1,12 @@
 {
-  "versionCode": 23,
-  "versionName": "1.5.3",
-  "apkUrl": "https://aka.doubaocdn.com/s/nE8t2ViQhA",
+  "versionCode": 24,
+  "versionName": "1.5.4",
+  "apkUrl": "https://aka.doubaocdn.com/s/OpK7g3k4CJ",
   "apkUrls": [
-    "https://aka.doubaocdn.com/s/nE8t2ViQhA",
-    "https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.3/doubao-gateway-1.5.3.apk"
+    "https://aka.doubaocdn.com/s/OpK7g3k4CJ",
+    "https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.4/doubao-gateway-1.5.4.apk"
   ],
-  "sha256": "cdc2ecd90c2d6498d5699b78998b0d36c66101a5c65355532a3a6136f19a22e0",
+  "sha256": "aec3fd3b06277b87af2634c130c673c6469fc37567405789e28afa6d6135704b",
   "sizeBytes": 1359949,
-  "notes": "v1.5.3 新增自动签到和手动签到两种模式：自动模式继续识别并点击官方活动页；手动模式只打开官方活动页，不自动点击，可自行签到、领取累签礼包和其他奖励，完成后点「确认完成」。首页左上角改用应用自身的 3D 图标。版本号 1.5.3，可直接覆盖安装，账号和签到数据保留。"
+  "notes": "v1.5.4 修复应用内更新安装弹窗：下载完成后会正常拉起系统安装器，显示覆盖安装确认；如果系统限制后台弹出安装界面，会提示去设置允许安装后重试。保留 v1.5.3 的自动签到、手动签到和首页应用图标。版本号 1.5.4，可直接覆盖安装，账号和签到数据保留。"
 }
