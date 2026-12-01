@@ -2,16 +2,16 @@
 
 把豆包账号的每日签到和对话能力收进一台 Android 手机：多账号管理、官方活动页签到、本地 OpenAI 兼容网关，以及从这里获取应用更新。
 
-当前版本：**v1.5.3**  
+当前版本：**v1.5.4**  
 系统要求：Android 8.0 及以上  
 安装包：约 1.3 MB
 
 ## 下载
 
-- **GitHub Release（推荐）**：<https://github.com/mod1900/doubao-gateway-updates/releases/tag/v1.5.3>
-- 直接下载 APK：<https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.3/doubao-gateway-1.5.3.apk>
-- CDN 备用：<https://aka.doubaocdn.com/s/nE8t2ViQhA>
-- SHA-256：`cdc2ecd90c2d6498d5699b78998b0d36c66101a5c65355532a3a6136f19a22e0`
+- **GitHub Release（推荐）**：<https://github.com/mod1900/doubao-gateway-updates/releases/tag/v1.5.4>
+- 直接下载 APK：<https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.4/doubao-gateway-1.5.4.apk>
+- CDN 备用：<https://aka.doubaocdn.com/s/OpK7g3k4CJ>
+- SHA-256：`aec3fd3b06277b87af2634c130c673c6469fc37567405789e28afa6d6135704b`
 
 > 本仓库是公开的更新清单和发布仓库，只放 `update.json`、发布说明和 Release APK；不运行服务，不保存任何账号、Cookie 或 API Key。应用源码在私有仓库维护。
 
@@ -59,13 +59,13 @@
 - 发现新版本时提示更新；下载后校验文件大小、SHA-256、包名、版本号和签名证书，全部通过才交给系统安装器。
 - 清单和 APK 都支持多个 HTTPS 地址按顺序回退；当前同时提供 GitHub Release 和 CDN 地址。
 - 安装由 Android 系统安装器确认，首次更新需要允许「安装未知应用」；不支持静默安装。
-- 与 v1.3.5–v1.5.3 使用同一签名，覆盖安装不会清除账号和签到数据。
+- 与 v1.3.5–v1.5.4 使用同一签名，覆盖安装不会清除账号和签到数据。
 
 ## 使用方式
 
 ### 1. 安装
 
-1. 从上面的 GitHub Release 或 CDN 下载 `doubao-gateway-1.5.3.apk`。
+1. 从上面的 GitHub Release 或 CDN 下载 `doubao-gateway-1.5.4.apk`。
 2. 在手机上允许浏览器安装应用；首次安装需要允许「安装未知应用」。
 3. 直接覆盖安装即可，不要先卸载。卸载会清除本机的账号和签到数据。
 
@@ -126,7 +126,7 @@ curl http://127.0.0.1:8790/healthz
 - 自动：启动 App 后，最多每 24 小时检查一次；发现新版本会提示。
 - 手动：进入「网关」页，底部「应用更新」卡片，点「检查更新」。
 - 下载完成后点安装；首次会跳转系统设置，允许本应用安装应用后返回继续。
-- v1.4.0 及更早版本没有应用内更新代码，需要手动安装一次 v1.5.x；从 v1.5.0 起后续版本才能应用内升级。
+- v1.4.0 及更早版本没有应用内更新代码，需要手动安装一次 v1.5.x；v1.5.0–v1.5.3 的旧版如果安装弹窗没有出现，请手动安装 v1.5.4 一次，之后应用内更新恢复正常。
 
 ## 当前边界
 
@@ -148,6 +148,7 @@ curl http://127.0.0.1:8790/healthz
 
 ## 版本记录
 
+- **v1.5.4**：修复应用内更新下载完成后未拉起系统安装确认界面的问题；保留自动/手动签到和首页应用图标。
 - **v1.5.3**：新增「自动签到」和「手动签到」；手动模式不自动点击，可自行领取累签礼包；首页左上角改用应用自身的 3D 图标。
 - **v1.5.0**：应用内更新；多地址下载回退；安装包 SHA-256、包名、版本和签名校验；安装流程移到 IO 线程。
 - **v1.4.0**：新增「全部账号签到」，多账号逐个执行并汇总结果。
@@ -159,14 +160,14 @@ curl http://127.0.0.1:8790/healthz
 
 ```json
 {
-  "versionCode": 23,
-  "versionName": "1.5.3",
-  "apkUrl": "https://aka.doubaocdn.com/s/nE8t2ViQhA",
+  "versionCode": 24,
+  "versionName": "1.5.4",
+  "apkUrl": "https://aka.doubaocdn.com/s/OpK7g3k4CJ",
   "apkUrls": [
-    "https://aka.doubaocdn.com/s/nE8t2ViQhA",
-    "https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.3/doubao-gateway-1.5.3.apk"
+    "https://aka.doubaocdn.com/s/OpK7g3k4CJ",
+    "https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.4/doubao-gateway-1.5.4.apk"
   ],
-  "sha256": "cdc2ecd90c2d6498d5699b78998b0d36c66101a5c65355532a3a6136f19a22e0",
+  "sha256": "aec3fd3b06277b87af2634c130c673c6469fc37567405789e28afa6d6135704b",
   "sizeBytes": 1359949,
   "notes": "更新说明"
 }
