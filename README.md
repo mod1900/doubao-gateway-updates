@@ -2,16 +2,16 @@
 
 把豆包账号的每日签到和对话能力收进一台 Android 手机：多账号管理、官方活动页签到、本地 OpenAI 兼容网关，以及从这里获取应用更新。
 
-当前版本：**v1.5.0**  
+当前版本：**v1.5.3**  
 系统要求：Android 8.0 及以上  
 安装包：约 1.3 MB
 
 ## 下载
 
-- **GitHub Release（推荐）**：<https://github.com/mod1900/doubao-gateway-updates/releases/tag/v1.5.0>
-- 直接下载 APK：<https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.0/doubao-gateway-1.5.0.apk>
-- CDN 备用：<https://aka.doubaocdn.com/s/VDaTNM1VEV>
-- SHA-256：`1262410cfabbcc24016b6f6f31981626345648450d2ffddb5054fd079280f327`
+- **GitHub Release（推荐）**：<https://github.com/mod1900/doubao-gateway-updates/releases/tag/v1.5.3>
+- 直接下载 APK：<https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.3/doubao-gateway-1.5.3.apk>
+- CDN 备用：<https://aka.doubaocdn.com/s/nE8t2ViQhA>
+- SHA-256：`cdc2ecd90c2d6498d5699b78998b0d36c66101a5c65355532a3a6136f19a22e0`
 
 > 本仓库是公开的更新清单和发布仓库，只放 `update.json`、发布说明和 Release APK；不运行服务，不保存任何账号、Cookie 或 API Key。应用源码在私有仓库维护。
 
@@ -30,7 +30,11 @@
 ### 2. 每日签到
 
 - 首页展示今日是否已签、今日额度、连续签到天数和最近 7 天记录。
-- 单账号签到：点「去签到」后打开豆包官方活动页，应用在页面内按文字识别「每日签到」入口并点击；页面必须完整可见，识别和点击都在官方页面里完成。
+- 首页同时提供「自动签到」和「手动签到」。
+- 自动签到：打开豆包官方活动页，应用在页面内按文字识别「每日签到」入口并点击；页面必须完整可见，识别和点击都在官方页面里完成。
+- 手动签到：只注入当前账号 Cookie 并打开官方活动页，不自动点击、不自动提交；签到、累签礼包和其他奖励由你在官方页面完成，最后点「确认完成」由应用记录结果。
+- 手动模式完成后只做一次只读状态探测：页面明确显示已签/已领则记录成功；没有明确回显时弹出二次确认，由你选择「仍然完成」或「继续操作」。
+- 今日已签后，首页仍保留「手动进入活动页 · 领累签礼包」入口，可补领累计签到奖励。
 - 多账号签到：保存 2 个及以上账号时，首页出现「全部账号签到（N 个）」，按账号列表逐个打开官方活动页签到，最后给出每个账号的成功或失败汇总。
 - 「自动同步签到状态」只负责在登录后和每天首次打开时静默刷新状态，不会代替你自动点签到。
 - 自动识别失败时不会伪装成功：页面会显示具体原因，并保留「识别并点击」「重新加载」按钮，也可以直接在页面上手动操作。
@@ -55,13 +59,13 @@
 - 发现新版本时提示更新；下载后校验文件大小、SHA-256、包名、版本号和签名证书，全部通过才交给系统安装器。
 - 清单和 APK 都支持多个 HTTPS 地址按顺序回退；当前同时提供 GitHub Release 和 CDN 地址。
 - 安装由 Android 系统安装器确认，首次更新需要允许「安装未知应用」；不支持静默安装。
-- 与 v1.3.5–v1.5.0 使用同一签名，覆盖安装不会清除账号和签到数据。
+- 与 v1.3.5–v1.5.3 使用同一签名，覆盖安装不会清除账号和签到数据。
 
 ## 使用方式
 
 ### 1. 安装
 
-1. 从上面的 GitHub Release 或 CDN 下载 `doubao-gateway-1.5.0.apk`。
+1. 从上面的 GitHub Release 或 CDN 下载 `doubao-gateway-1.5.3.apk`。
 2. 在手机上允许浏览器安装应用；首次安装需要允许「安装未知应用」。
 3. 直接覆盖安装即可，不要先卸载。卸载会清除本机的账号和签到数据。
 
@@ -144,6 +148,7 @@ curl http://127.0.0.1:8790/healthz
 
 ## 版本记录
 
+- **v1.5.3**：新增「自动签到」和「手动签到」；手动模式不自动点击，可自行领取累签礼包；首页左上角改用应用自身的 3D 图标。
 - **v1.5.0**：应用内更新；多地址下载回退；安装包 SHA-256、包名、版本和签名校验；安装流程移到 IO 线程。
 - **v1.4.0**：新增「全部账号签到」，多账号逐个执行并汇总结果。
 - **v1.3.12**：重做签到流程，改为在官方活动页按文字识别并点击，失败保留手动兜底。
@@ -154,15 +159,15 @@ curl http://127.0.0.1:8790/healthz
 
 ```json
 {
-  "versionCode": 20,
-  "versionName": "1.5.0",
-  "apkUrl": "https://aka.doubaocdn.com/s/VDaTNM1VEV",
+  "versionCode": 23,
+  "versionName": "1.5.3",
+  "apkUrl": "https://aka.doubaocdn.com/s/nE8t2ViQhA",
   "apkUrls": [
-    "https://aka.doubaocdn.com/s/VDaTNM1VEV",
-    "https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.0/doubao-gateway-1.5.0.apk"
+    "https://aka.doubaocdn.com/s/nE8t2ViQhA",
+    "https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.3/doubao-gateway-1.5.3.apk"
   ],
-  "sha256": "1262410cfabbcc24016b6f6f31981626345648450d2ffddb5054fd079280f327",
-  "sizeBytes": 1327021,
+  "sha256": "cdc2ecd90c2d6498d5699b78998b0d36c66101a5c65355532a3a6136f19a22e0",
+  "sizeBytes": 1359949,
   "notes": "更新说明"
 }
 ```
