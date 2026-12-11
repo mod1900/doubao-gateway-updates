@@ -2,16 +2,16 @@
 
 把豆包账号的每日签到和对话能力收进一台 Android 手机：多账号管理、官方活动页签到、本地 OpenAI 兼容网关，以及从这里获取应用更新。
 
-当前版本：**v1.5.5**  
+当前版本：**v1.5.6**  
 系统要求：Android 8.0 及以上  
 安装包：约 1.3 MB
 
 ## 下载
 
-- **GitHub Release（推荐）**：<https://github.com/mod1900/doubao-gateway-updates/releases/tag/v1.5.5>
-- 直接下载 APK：<https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.5/doubao-gateway-1.5.5.apk>
-- CDN 备用：<https://aka.doubaocdn.com/s/LOT46GFGJj>
-- SHA-256：`8266d5fb09401a7a76bdd9c1ddd75c5261127455945a505571d773b4697c8160`
+- **GitHub Release（推荐）**：<https://github.com/mod1900/doubao-gateway-updates/releases/tag/v1.5.6>
+- 直接下载 APK：<https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.6/doubao-gateway-1.5.6.apk>
+- CDN 备用：<https://aka.doubaocdn.com/s/M6mleac38f>
+- SHA-256：`cc2f526853b7bfd36d07da44fed76836b702c2b58bddecdeb0a5a8f944c1b2d7`
 
 > 本仓库是公开的更新清单和发布仓库，只放 `update.json`、发布说明和 Release APK；不运行服务，不保存任何账号、Cookie 或 API Key。应用源码在私有仓库维护。
 
@@ -51,6 +51,7 @@
   - `GET /healthz`：健康检查，不需要 API Key。
 - 豆包模型：`doubao`（快速）、`doubao-quick`（极速）、`doubao-pro`（增强）、`doubao-think`（深度思考）、`doubao-auto`（自动）、`doubao-expert`（专家推理）。
 - 第三方模型名自动映射：`gpt-4o`、`gpt-4o-mini`、`gpt-3.5-turbo`、`o1`、`o3-mini`、`deepseek-r1`、`claude-3-5-sonnet`、`gemini-2.0-flash` 等自动路由到豆包对应档位，写死模型名的客户端可直接使用。
+- 豆包工作同款第三方模型名（套皮）：`DeepSeek V4.1 Flash`、`DeepSeek V4 Pro`、`GLM 5.4/5.3`、`Qwen 4 Max/3.8`、`Kimi K3.1 Pro/K3`、`MiniMax M4`、`Step 5`、`MiMo V2.6` 等，客户端可显示并选择；Flash 走快速档、旗舰走深度思考档，忽略大小写/空格/连字符写法。
 - 自定义智能体：模型名 `doubao-bot-{智能体ID}` 可反代豆包 App 内任意官方智能体。
 - 未知模型名智能回退到豆包，不报错；响应回显客户端请求的原始模型名。
 - 注意：所有模型最终都路由到豆包官方接口，第三方模型名仅为兼容别名，并非真正调用对应厂商模型。
@@ -63,13 +64,13 @@
 - 发现新版本时提示更新；下载后校验文件大小、SHA-256、包名、版本号和签名证书，全部通过才交给系统安装器。
 - 清单和 APK 都支持多个 HTTPS 地址按顺序回退；当前同时提供 GitHub Release 和 CDN 地址。
 - 安装由 Android 系统安装器确认，首次更新需要允许「安装未知应用」；不支持静默安装。
-- 与 v1.3.5–v1.5.5 使用同一签名，覆盖安装不会清除账号和签到数据。
+- 与 v1.3.5–v1.5.6 使用同一签名，覆盖安装不会清除账号和签到数据。
 
 ## 使用方式
 
 ### 1. 安装
 
-1. 从上面的 GitHub Release 或 CDN 下载 `doubao-gateway-1.5.5.apk`。
+1. 从上面的 GitHub Release 或 CDN 下载 `doubao-gateway-1.5.6.apk`。
 2. 在手机上允许浏览器安装应用；首次安装需要允许「安装未知应用」。
 3. 直接覆盖安装即可，不要先卸载。卸载会清除本机的账号和签到数据。
 
@@ -152,6 +153,7 @@ curl http://127.0.0.1:8790/healthz
 
 ## 版本记录
 
+- **v1.5.6**：新增豆包工作同款第三方模型名（套皮），客户端可显示选择，实际由豆包回答；归一化匹配、回显原始模型名。
 - **v1.5.5**：扩展可反代模型——豆包全档位、第三方模型名自动映射、自定义智能体（doubao-bot-{id}）、未知模型智能回退；纯内存路由不影响速度。
 - **v1.5.4**：修复应用内更新下载完成后未拉起系统安装确认界面的问题；保留自动/手动签到和首页应用图标。
 - **v1.5.3**：新增「自动签到」和「手动签到」；手动模式不自动点击，可自行领取累签礼包；首页左上角改用应用自身的 3D 图标。
@@ -165,14 +167,14 @@ curl http://127.0.0.1:8790/healthz
 
 ```json
 {
-  "versionCode": 25,
-  "versionName": "1.5.5",
-  "apkUrl": "https://aka.doubaocdn.com/s/LOT46GFGJj",
+  "versionCode": 26,
+  "versionName": "1.5.6",
+  "apkUrl": "https://aka.doubaocdn.com/s/M6mleac38f",
   "apkUrls": [
-    "https://aka.doubaocdn.com/s/LOT46GFGJj",
-    "https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.5/doubao-gateway-1.5.5.apk"
+    "https://aka.doubaocdn.com/s/M6mleac38f",
+    "https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.6/doubao-gateway-1.5.6.apk"
   ],
-  "sha256": "8266d5fb09401a7a76bdd9c1ddd75c5261127455945a505571d773b4697c8160",
+  "sha256": "cc2f526853b7bfd36d07da44fed76836b702c2b58bddecdeb0a5a8f944c1b2d7",
   "sizeBytes": 1359949,
   "notes": "更新说明"
 }
