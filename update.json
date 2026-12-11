@@ -1,12 +1,12 @@
 {
-  "versionCode": 25,
-  "versionName": "1.5.5",
-  "apkUrl": "https://aka.doubaocdn.com/s/LOT46GFGJj",
+  "versionCode": 26,
+  "versionName": "1.5.6",
+  "apkUrl": "https://aka.doubaocdn.com/s/M6mleac38f",
   "apkUrls": [
-    "https://aka.doubaocdn.com/s/LOT46GFGJj",
-    "https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.5/doubao-gateway-1.5.5.apk"
+    "https://aka.doubaocdn.com/s/M6mleac38f",
+    "https://github.com/mod1900/doubao-gateway-updates/releases/download/v1.5.6/doubao-gateway-1.5.6.apk"
   ],
-  "sha256": "8266d5fb09401a7a76bdd9c1ddd75c5261127455945a505571d773b4697c8160",
+  "sha256": "cc2f526853b7bfd36d07da44fed76836b702c2b58bddecdeb0a5a8f944c1b2d7",
   "sizeBytes": 1359949,
-  "notes": "v1.5.5 扩展可反代模型：新增豆包全档位（doubao/quick/pro/think/auto/expert），支持 gpt-4o、o1、deepseek-r1、claude 等第三方模型名自动路由到豆包对应档位，doubao-bot-{智能体ID} 可反代任意官方智能体，未知模型名智能回退。纯内存路由不影响速度。可直接覆盖安装，账号和签到数据保留。"
+  "notes": "v1.5.6 新增豆包工作同款第三方模型名（套皮）：DeepSeek V4.1 Flash/V4 Pro、GLM 5.4/5.3、Qwen 4 Max/3.8、Kimi K3.1 Pro/K3、MiniMax M4、Step 5、MiMo V2.6 等，客户端可显示并选择这些模型名，实际由豆包模型回答。Flash 走快速档、旗舰走深度思考档；归一化匹配兼容大小写/空格/连字符写法；响应回显原始模型名。纯内存路由不影响速度，可直接覆盖安装，账号和签到数据保留。"
 }
