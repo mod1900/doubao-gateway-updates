@@ -8,5 +8,5 @@
   ],
   "sha256": "cc2f526853b7bfd36d07da44fed76836b702c2b58bddecdeb0a5a8f944c1b2d7",
   "sizeBytes": 1359949,
-  "notes": "v1.5.6 新增豆包工作同款第三方模型名（套皮）：DeepSeek V4.1 Flash/V4 Pro、GLM 5.4/5.3、Qwen 4 Max/3.8、Kimi K3.1 Pro/K3、MiniMax M4、Step 5、MiMo V2.6 等，客户端可显示并选择这些模型名，实际由豆包模型回答。Flash 走快速档、旗舰走深度思考档；归一化匹配兼容大小写/空格/连字符写法；响应回显原始模型名。纯内存路由不影响速度，可直接覆盖安装，账号和签到数据保留。"
+  "notes": "v1.5.6 新增模型：DeepSeek V4.1 Flash/V4 Pro、GLM 5.4/5.3、Qwen 4 Max/3.8、Kimi K3.1 Pro/K3、MiniMax M4、Step 5、MiMo V2.6 等，客户端可直接显示并选择。Flash 响应更快、旗舰回答更充分；模型名归一化匹配兼容大小写/空格/连字符写法；响应回显原始模型名。纯内存路由不影响速度，可直接覆盖安装，账号和签到数据保留。"
 }
